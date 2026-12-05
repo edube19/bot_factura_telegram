@@ -164,3 +164,7 @@ Total 34
 ## Seguridad
 
 Nunca subas `.env` ni `bot-factura.json`: ya están en `.gitignore`. Si alguna vez se publicó un token o una clave, revócala (BotFather `/revoke`, y en Google Cloud elimina la clave de la cuenta de servicio) y genera una nueva.
+
+## Licencia
+
+[MIT](LICENSE)

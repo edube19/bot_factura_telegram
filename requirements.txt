@@ -1,5 +1,5 @@
-pyTelegramBotAPI
-gspread
-python-dotenv
-google-genai
-pydantic
+pyTelegramBotAPI==4.33.0
+gspread==6.2.1
+python-dotenv==1.2.2
+google-genai==2.26.0
+pydantic==2.13.5
