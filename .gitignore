@@ -1,4 +1,17 @@
+# Secretos: nunca subir
 .env*
 !.env.example
 bot-factura*.json
+*.json.bak
+
+# Fotos de vales reales (pueden tener datos personales)
+*.jpg
+*.jpeg
+*.png
+*.heic
+
+# Python
 __pycache__/
+*.pyc
+venv/
+.venv/
